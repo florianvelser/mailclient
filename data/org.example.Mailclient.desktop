@@ -1,0 +1,20 @@
+[Desktop Entry]
+Type=Application
+Name=Mailclient
+GenericName=Email Client
+GenericName[de]=E-Mail-Programm
+Comment=Read and send email
+Comment[de]=E-Mails lesen und schreiben
+Exec=@BINDIR@/mailclient %u
+Icon=org.example.Mailclient
+Categories=GNOME;GTK;Network;Email;
+Keywords=mail;email;imap;smtp;post;
+MimeType=x-scheme-handler/mailto;
+StartupNotify=true
+X-GNOME-UsesNotifications=true
+Actions=compose;
+
+[Desktop Action compose]
+Name=New Message
+Name[de]=Neue Nachricht
+Exec=@BINDIR@/mailclient mailto:

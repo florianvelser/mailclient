@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.example.Mailclient</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary</project_license>
+  <name>Mailclient</name>
+  <summary>Lightweight email client</summary>
+  <summary xml:lang="de">Schlanker E-Mail-Client</summary>
+  <description>
+    <p>Reads and sends email over IMAP and SMTP, with conversations, offline access and full-text search.</p>
+    <p xml:lang="de">Liest und sendet E-Mails über IMAP und SMTP, mit Konversationen, Offline-Zugriff und Volltextsuche.</p>
+  </description>
+  <launchable type="desktop-id">org.example.Mailclient.desktop</launchable>
+  <url type="homepage">https://example.org</url>
+  <developer id="org.example"><name>Mailclient</name></developer>
+  <content_rating type="oars-1.1"/>
+</component>
